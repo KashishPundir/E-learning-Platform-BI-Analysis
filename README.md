@@ -273,12 +273,19 @@ E-Learning-Analytics-Dashboard/
 
 ## Dashboard Highlights
 ✅ Executive Overview for institution-wide performance monitoring
+
 ✅ Student Performance & Engagement analysis using GPA, Attendance, and LMS Engagement metrics
+
 ✅ Student Retention & Dropout Risk monitoring through predictive indicators and alert tracking
+
 ✅ Interactive filtering by Program, Academic Year, Semester, Student Status, and Dropout Prediction
+
 ✅ Program-level, Course-level, and Student-level analytical insights
+
 ✅ KPI-driven reporting to support academic decision-making
+
 ✅ Retention-focused analytics for proactive student intervention strategies
+
 ✅ End-to-end Power BI solution incorporating data modeling, DAX, Power Query, and interactive visualizations
 
 ## Author
