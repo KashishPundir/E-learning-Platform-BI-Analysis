@@ -25,10 +25,11 @@ An interactive Power BI project for exploring student performance, learning enga
 
 The **E-Learning Analytics & Student Dropout Risk Dashboard** is an interactive business intelligence solution built in Microsoft Power BI. It brings together student, academic, dropout-prediction, alert, and system-performance data to support exploration of academic outcomes and student engagement.
 
-The project combines six Excel datasets containing **3,000 records in total**. Its two report pages focus on:
+The project combines six Excel datasets containing **3,000 records in total**. Its three report pages focus on:
 
-1. Student academic performance and learning engagement.
-2. Student dropout-risk indicators and alert trends.
+1. Executive Overview
+2. Student academic performance and learning engagement.
+3. Student dropout-risk indicators and alert trends.
 
 The dashboard is designed to help users move beyond isolated totals and explore patterns across students, programs, courses, academic periods, and alert categories.
 
@@ -46,48 +47,58 @@ The dashboard is designed to help users move beyond isolated totals and explore 
 ## Dashboard Pages
 
 ### 1. Executive Overview
+
+This page provides a high-level view of student demographics, academic performance, enrollment trends, and retention indicators across the institution.
+
+**Visuals and analysis include:**
+
+- Total Students, Average GPA, Average Attendance, At-Risk Students, and Graduated Students KPIs.
+- Total Students by Program.
+- Student Status Distribution by Program (Active, Graduated, Dropped).
+- Attendance vs GPA Analysis.
+- Students at Risk of Dropout by Program.
+- Student Enrollment Trend by Academic Year.
+
+**Purpose:** Provide decision-makers with a consolidated overview of student performance, engagement, enrollment patterns, academic status distribution, and dropout-risk indicators for quick institutional monitoring.
 ![Executive Overview Dashboard](Screenshots/Executive%20Overview.png)
 
 ### 2. Student Performance & Engagement
 
-This page focuses on academic outcomes and student learning behavior.
+This page focuses on academic achievement, student learning behavior, and engagement patterns across programs and courses.
 
 **Visuals and analysis include:**
 
-- Student attendance versus GPA distribution.
-- LMS engagement versus GPA analysis.
-- Average GPA by academic program.
-- Course-wise academic performance.
-- Student enrollment and course distribution.
+- Average Academic Marks KPI.
+- Best Performing Program and Lowest Performing Program KPIs.
+- GPA Distribution Histogram.
+- LMS Engagement vs GPA Analysis.
+- Course-wise Academic Performance Matrix.
+- Student Performance Category Distribution.
+- Average GPA by Academic Program.
 
-**Purpose:** Explore how attendance and learning engagement vary alongside academic performance, and compare outcomes across programs and courses.
+**Purpose:** Analyze academic performance across programs and courses while exploring how GPA and LMS engagement relate to student learning outcomes. The page helps identify performance trends and compare academic results across different student groups.
 
 ![Student Performance Dashboard](Screenshots/Student%20Performance%20%26%20Engagement.png)
 
 
 ### 3. Student Dropout Risk & Alerts
 
-This page focuses on students flagged as potential dropout risks, academic-status distribution, and alert monitoring.
+This page focuses on student retention, dropout-risk identification, and academic alert monitoring.
 
 **Visuals and analysis include:**
 
-- Student distribution by academic status.
-- At-risk student distribution by program.
-- Alerts by trigger type and resolution status.
-- Attendance and LMS engagement analysis.
-- Student-level academic and risk overview.
+- Students at Risk of Dropout KPI.
+- Students at Risk (%) KPI.
+- Total Risk Alerts KPI.
+- Average Attendance of At-Risk Students KPI.
+- Attendance & LMS Engagement by Risk Status.
+- At-Risk Student Distribution by Program.
+- Student-Level Academic and Risk Details Table.
+- Student Alerts by Trigger Type and Resolution Status.
+  
+**Purpose:** Identify students exhibiting risk factors associated with dropout, analyze attendance and engagement patterns among at-risk students, monitor academic alerts, and support timely intervention strategies to improve student retention and success.
 
-**Interactive filters include:**
-
-- Academic year
-- Semester
-- Program
-- Student status
-- Dropout prediction (Y/N)
-
-**Purpose:** Examine the indicators associated with students flagged as at risk and monitor alerts that may require academic follow-up.
-
-![Student Retention & Dropout Rate Analysis](Screenshots/Student%20Retention%20%26%20Dropout%20Risk%20Analysis.png)
+![Student Retention & Dropout Rate Analysis](Screenshots/Student%20Retention%20%26%20Dropout%20Risk.png)
 
 ---
 
@@ -108,18 +119,19 @@ The project uses six Excel datasets, each reported as containing 500 records.
 
 ## Data Model & Analysis
 
-The datasets are connected through shared identifiers, including `Student_ID`, where applicable.
+The dashboard was developed using six interconnected Excel datasets containing student academic, engagement, enrollment, dropout prediction, and alert information. Data was imported into Power BI and structured using a relational data model centered on common identifiers such as Student_ID, enabling analysis across multiple dimensions including programs, academic years, semesters, courses, and student statuses.
 
-The modeling and preparation work described for this project includes:
+**Data Modeling & Preparation:**
 
-- Importing and organizing the six Excel tables in Power BI.
-- Establishing relationships between student information and related academic or operational records.
-- Reviewing relationship cardinality and cross-filter direction.
-- Checking data types and aggregation behavior.
-- Using grouping and aggregation to support student-level and program-level reporting.
-- Enabling report visuals to respond to relevant filters.
+The data preparation and modeling process included:
 
-Relationship cardinality should be based on actual key uniqueness in each table. A one-to-one or one-to-many relationship should not be assumed without checking the underlying records.
+- Importing and transforming six Excel datasets using Power Query.
+- Cleaning and validating data types to ensure accurate calculations and aggregations.
+- Creating relationships between student, academic performance, dropout prediction, and alert datasets using shared identifiers.
+- Reviewing relationship cardinality and cross-filter behavior to support accurate reporting.
+- Developing calculated columns and DAX measures for KPI reporting and analytical insights.
+- Structuring data to support student-level, course-level, program-level, and institution-level analysis.
+- Implementing slicers and filter interactions to enable dynamic exploration across all report pages.
 
 ## Key Metrics
 
@@ -133,49 +145,62 @@ The report includes or is designed around the following KPI areas:
 | Average LMS Engagement     | Learning-platform engagement level                       |
 | Predicted At-Risk Students | Students flagged in the supplied dropout-prediction data |
 | Graduated Students         | Number of students with graduated status                 |
-| Total Alerts               | Number of student alerts                                 |
-| At-Risk Percentage         | Share of students flagged as at risk                     |
+| Total Risk Alerts          | Total academic and engagement alerts generated                               |
+| Students at Risk (%)       | Percentage of students predicted as at risk                    |
 
 
 ## Power BI Features
 
-### Data preparation and modeling
 
-- Excel data import and Power Query preparation.
-- Table relationships through shared identifiers.
-- Data-type and aggregation checks.
+### Data Preparation & Modeling
 
-### Measures and reporting
+- Excel data import and transformation using Power Query.
+- Relational data modeling through shared identifiers.
+- Data cleansing, validation, and type management.
+- Creation of calculated columns and DAX measures.
+- Support for multi-dimensional analysis across students, programs, courses, semesters, and academic years.
+  
+### Measures & Reporting
 
-- DAX measures for KPI reporting.
-- Aggregated views by student, program, course, and academic period.
-- KPI cards for summary indicators.
+- DAX measures for KPI calculations and performance monitoring.
+- Program-level, course-level, and student-level aggregations.
+- Enrollment, engagement, performance, and retention reporting.
+- Dynamic KPI cards and summary indicators across dashboard pages.
+  
+### Visualizations & Interactivity
 
-### Visualizations and interaction
-
-- Scatter charts for relationship analysis.
-- Bar and column charts for category comparisons.
-- Donut charts for distribution analysis.
-- Tables for student-level details.
-- Slicers and cross-filtering for interactive exploration.
-- Bookmark-based filter panel with open/close behavior.
-- Selection-pane and layer management for visual overlays.
-- Consistent visual formatting, titles, and colors.
+- KPI cards for executive-level monitoring.
+- Scatter plots for attendance, GPA, and LMS engagement analysis.
+- Bar and column charts for program and risk comparisons.
+- Histogram for GPA distribution analysis.
+- Matrix visual for course-wise academic performance comparison.
+- Trend analysis visual for student enrollment patterns.
+- Detailed student-level tables for retention monitoring.
+- Interactive slicers for Program, Academic Year, Semester, Student Status, and Dropout Prediction.
+- Cross-filtering and drill-down interactions across report pages.
+- Bookmark-driven filter panel for improved user experience.
+- Consistent color themes, titles, labels, and visual formatting standards.
 
 ---
 
-## Business Questions
+## Business Questions Addressed:
 
-The dashboard supports investigation of questions such as:
+The dashboard is designed to answer key academic and retention-related questions, including:
 
-1. How does student attendance vary with GPA?
-2. Does LMS engagement show a relationship with academic performance?
-3. Which programs have more students flagged as potential dropout risks?
-4. How are students distributed across active, graduated, and dropped statuses?
-5. Which alert categories generate the most alerts?
-6. What proportion of alerts are pending versus resolved?
-7. How do attendance and GPA compare for students flagged as at risk?
-8. How does academic performance differ across courses and programs?
+1. What is the overall academic and retention performance of the institution?
+2. How does attendance influence student academic performance?
+3. Is there a relationship between LMS engagement and GPA?
+4. Which academic programs demonstrate stronger or weaker student outcomes?
+5. How are students distributed across Active, Graduated, and Dropped statuses?
+6. Which programs contain the largest proportion of students identified as at risk of dropout?
+7. What percentage of students are currently classified as at risk?
+8. Which alert categories generate the highest number of risk alerts?
+9. What is the current resolution status of student alerts?
+10. What attendance and engagement patterns are associated with at-risk students?
+11. How does academic performance vary across programs and courses?
+12. How have enrollment levels changed across academic years?
+
+
 
 ## Business Value
 
@@ -245,6 +270,16 @@ E-Learning-Analytics-Dashboard/
 7. **Explore the report** using the slicers, filters, and visual interactions.
 
 ---
+
+## Dashboard Highlights
+✅ Executive Overview for institution-wide performance monitoring
+✅ Student Performance & Engagement analysis using GPA, Attendance, and LMS Engagement metrics
+✅ Student Retention & Dropout Risk monitoring through predictive indicators and alert tracking
+✅ Interactive filtering by Program, Academic Year, Semester, Student Status, and Dropout Prediction
+✅ Program-level, Course-level, and Student-level analytical insights
+✅ KPI-driven reporting to support academic decision-making
+✅ Retention-focused analytics for proactive student intervention strategies
+✅ End-to-end Power BI solution incorporating data modeling, DAX, Power Query, and interactive visualizations
 
 ## Author
 
