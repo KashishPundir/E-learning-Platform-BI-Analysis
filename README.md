@@ -3,6 +3,8 @@
 An interactive Power BI project for exploring student performance, learning engagement, dropout-risk indicators, and academic alerts.
 
 ---
+# Dashboard Link:
+https://krmangalameduin-my.sharepoint.com/:u:/g/personal/2301420006_krmu_edu_in/IQDVJGPKkBrkS7mKw6yBZmVqASaH5_HTQPGR65zP11QZXxA?e=VKgHmR
 
 ## Table of Contents
 
